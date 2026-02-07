@@ -1,36 +1,81 @@
 <!DOCTYPE html>
-<html>
-
+<html lang="en">
 <head>
-  <title>Page Title</title>
-  <link rel="stylesheet" href="./style02.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Now</title>
+    <link rel="stylesheet" href="style02.css">
 </head>
-
 <body>
 
-  <header>
-    <h1>Logo</h1>
-      <nav>
-        <a href="#">Home</a>
-        <a href="#">Menu</a>
-      </nav>
-  </header>
-  <main>
-        <section>
-            <article>
-                <h2>Pizza Resturant</h2>
-                <p>
-                    Taste delicious pizzas from all over the world 
-                </p>
-            </article>
-        </section>
+    <header class="top-header">
+        <div class="nav-bar">
+            <div class="logo">☀️ Weather Now</div>
+            <button class="units-btn">⚙️ Units ⌄</button>
+        </div>
+
+        <h1 class="main-title">How's the sky looking today?</h1>
+
+        <div class="search-section">
+            <div class="search-input-wrapper">
+                <span class="search-icon">🔍</span>
+                <input type="text" placeholder="Search for a place...">
+            </div>
+            <button class="search-btn">Search</button>
+        </div>
+    </header>
+
+    <main class="content-body">
+        <div class="layout-wrapper">
+            <div class="left-panel">
+                <div class="hero-card">
+                    <div class="location-box">
+                        <h2>Berlin, Germany</h2>
+                        <p>Tuesday, Aug 5, 2025</p>
+                    </div>
+                    <div class="temp-box">
+                        <span class="main-sun">☀️</span>
+                        <span class="main-temp">20°</span>
+                    </div>
+                </div>
+
+              <div class="stats-row">
+                  <div class="stat-card"><span>Feels Like</span><strong>18°</strong></div>
+                  <div class="stat-card"><span>Humidity</span><strong>46%</strong></div>
+                  <div class="stat-card"><span>Wind</span><strong>14 km/h</strong></div>
+                  <div class="stat-card"><span>Precipitation</span><strong>0 mm</strong></div>
+              </div>
+
+              <h3 class="section-label">Daily forecast</h3>
+              <div class="daily-row">
+                    <div class="day-item"><span>Tue</span><span>🌧️</span><strong>20° 14°</strong></div>
+                    <div class="day-item"><span>Wed</span><span>🌧️</span><strong>21° 15°</strong></div>
+                    <div class="day-item"><span>Thu</span><span>☀️</span><strong>24° 14°</strong></div>
+                    <div class="day-item"><span>Fri</span><span>⛅</span><strong>25° 13°</strong></div>
+                    <div class="day-item"><span>Sat</span><span>⛈️</span><strong>21° 15°</strong></div>
+                    <div class="day-item"><span>Sun</span><span>🌧️</span><strong>25° 16°</strong></div>
+                    <div class="day-item"><span>Mon</span><span>🌊</span><strong>24° 15°</strong></div>
+              </div>
+          </div>
+
+            <div class="right-panel">
+                <div class="hourly-container">
+                    <div class="hourly-header">
+                        <h3>Hourly forecast</h3>
+                        <select><option>Tuesday</option></select>
+                    </div>
+                    <div class="hour-item"><span>3 PM</span><span>🌥️</span><span>20°</span></div>
+                    <div class="hour-item"><span>4 PM</span><span>⛅</span><span>20°</span></div>
+                    <div class="hour-item"><span>5 PM</span><span>☀️</span><span>20°</span></div>
+                    <div class="hour-item"><span>6 PM</span><span>🌥️</span><span>19°</span></div>
+                    <div class="hour-item"><span>7 PM</span><span>🌧️</span><span>18°</span></div>
+                    <div class="hour-item"><span>8 PM</span><span>🌫️</span><span>18°</span></div>
+                    <div class="hour-item"><span>9 PM</span><span>🌧️</span><span>17°</span></div>
+                    <div class="hour-item"><span>10 PM</span><span>🌧️</span><span>17°</span></div>
+                </div>
+            </div>
+        </div>
     </main>
 
-    <footer>
-        <p>Contact us: 012882909</p>
-        <p>© 2025 Pizza Resturant</p>
-    </footer>
-
 </body>
-
 </html>
